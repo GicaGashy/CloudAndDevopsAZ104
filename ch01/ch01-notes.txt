@@ -1,0 +1,64 @@
+
+I
+1 - Microsoft Entra ID Benefits and Features
+Manage access to Azure services and resources for your users
+Provides application management, auth, device management and hybrid identity.
+
+Local:
+Kerberos, NTLM
+
+Microsoft Entra Id:
+SAML, Oauth, Open ID, WS-Federation
+
+They get synced between Local & Cloud
+
+2 - Microsoft Entra ID Concepts
+Identity: an object that can be authenticated
+Account: An identity that has data ssociated with it (has some data associated with it)
+Microsoft Entra Id Account: an identity created through Entra ID or another Microsoft cloude service
+Tenant/directory: a tenant is automatically created when your organization signs up for a Microfost cloud service subscription
+Azure subscription: Used to pay for Azure cloude services
+
+3 - Compare Microsoft Entra ID and Active Directory Domain Services
+- Microsoft Entra ID is primarily an identity solution
+- Queried using the REST API over HTTP and HTTPS
+- uses HTTP(s) protocols such as SAML, WS-Federation, and OpenId Connect for authentication (and OAuth auth)
+- Includes federation services, and many third-party services (such as Facebook)
+- Microsoft Entra ID users and groups are created in a flat structure, and there are no Organizational Units or Group Policy Objects
+
+4 - Select Microsoft Entra Plans & Pricing (examples)
+- Single Sign-On (unlimited)
+- Cloud and Federated auth
+- Advanced group management
+- Self-service account management portal
+- MFA
+- Conditional access
+- Risk-based Conditional access
+- Automated user and group provisioning to apps
+- Privileged identity management
+
+5 - Implement Self-Service Passowrd Reset
+    1) Deterine who can use self-service password reset
+    2) Choose the number of authentication methods required and the methods available (email, phone, questions)
+    3) You can require users to register for SSPR (same process as MFA)
+
+II  
+
+1 - Create user Accounts
+- All users must have an account
+- The account is used for auth and authorization
+- Each user account has additional properties
+
+2 - Manage User Accounts
+- Must be global admin or user admin
+- User profile
+- Deleted users can be restored for 30 days
+- Sign in and audit log info is available
+
+3 - Create Group Accounts
+- Group types: Security Groups, Distributed (emails only)
+- Assigment Types: assigned, dynamic user, dynamic device
+
+4- Assign Licenses to Users and Groups
+- Entra ID comes as free service (more functionality P1 ro P2 license)
+- 
