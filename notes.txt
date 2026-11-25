@@ -1,2 +1,34 @@
 https://labs.xtremelabs.io/
 Key: MOC-SYUSYK68Z
+
+---
+
+https://teams.microsoft.com/meet/3276317232940710?p=FzHPkDblIvQnq4g8k3
+
+
+
+---
+
+winget install Microsoft.VisualStudioCode
+ 
+winget install Hashicorp.Terraform
+ 
+winget install Microsoft.AzureCLI
+ 
+winget install Git.Git
+ 
+code --install-extension HashiCorp.terraform
+ 
+Code Extension: 
+
+Azure CLI Tools
+ 
+ 
+ 
+terraform version
+
+git --version
+
+az --version
+
+ 
