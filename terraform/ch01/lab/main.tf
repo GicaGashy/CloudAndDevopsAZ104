@@ -20,5 +20,5 @@ resource "azurerm_resource_group" "zhk" {
   name     = "rg-zhk-demo1"
   location = azurerm_resource_group.rg.location
 }
-// XLab-zHm-302@xtremelabs.us
-// d*$LF*cL
+// XLab-XYN-190@xtremelabs.us
+// pdJ@&taL
